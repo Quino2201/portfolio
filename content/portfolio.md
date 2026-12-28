@@ -10,9 +10,9 @@
 
 *Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
-1. 
-2. 
-3. 
+1. Initiation à la recherche sur le terrain (observation directe, entretien)
+2. Travailler en équipe sur la durée et respecter des échéances de rendu
+3. Apprendre à faire une vidéo courte présentant un sujet sociétal
 4. 
 5. 
 
