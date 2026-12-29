@@ -15,7 +15,7 @@
 
 ## Création des couches de la taille de la zone d'étude 
 ### 1. Création d'un masque 
-Pour cela j'ai utiliser la couche pente qui est déjà de la taille de ma zone d'étude. Ouest 	6.52° E, Est 	6.75° E, Sud 	46.49° N , Nord 	46.63° N, ce qui représente Lausanne et ses communes limitrophes ou proches. J'ai crée un masque a partir de cette couche en faisant ces étapes suivantes **Processing → Toolbox → Extract layer extent** , en choisisant la couche mnt_lausanne et enfin la nommé masque.
+Pour cela j'ai utiliser la couche pente qui est déjà de la taille de ma zone d'étude. Ouest 	6.52° E, Est 	6.75° E, Sud 	46.49° N , Nord 	46.63° N, ce qui représente Lausanne et ses 6 communes limitrophes ou proches (Lausanne,Renens (VD), Prilly, Crissier, Pully, Epalinges). J'ai crée un masque a partir de cette couche en faisant ces étapes suivantes **Processing → Toolbox → Extract layer extent** , en choisisant la couche mnt_lausanne et enfin la nommé masque.
 
 ### 2. Couper toutes les couches à la taille de la zone d'étude.
 Pour cette étape j'ai utiliser l'outil **clip**. A chaque processus je sélectionnais la couche masque dans **overlay layer**. Une fois toutes mes couches coupées je les ai palcées dans le groupe **temp**. 
